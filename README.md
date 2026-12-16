@@ -24,7 +24,7 @@ pacman-key --init
 pacman -Sy
 pacman -S git
 cd /root
-git clone https://github.com/Hmz-x/arch-install
+git clone https://github.com/selfcaused/arch-install
 ./arch-install/format_n_mount.sh
 # If something wrong with fstab entry, fix it and write to /mnt/etc/fstab
 # genfstab -U /mnt > /mnt/etc/fstab
@@ -39,7 +39,7 @@ git clone https://github.com/Hmz-x/arch-install
 pacman -Sy
 pacman -S git
 cd /root
-git clone https://github.com/Hmz-x/arch-install
+git clone https://github.com/selfcaused/arch-install
 ./arch-install/config_base_install.sh
 exit # exit out of chroot
 umount -R /mnt # unmount all partitions

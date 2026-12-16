@@ -1,6 +1,6 @@
 #!/bin/bash
 
-DOTFILES_REPO='https://github.com/Hmz-x/dotfiles'
+DOTFILES_REPO='https://github.com/selfcaused/dotfiles'
 
 confirm_in()
 {
