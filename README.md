@@ -8,15 +8,15 @@ default (even in a virtual environment) before running this script.
 
 ## Order of the scripts
 
-1. format_n_mount.sh
-2. install_pkgs_n_chroot.sh
-3. config_base_install.sh
-4. config_fresh_install.sh
-5. finish_install.sh
+1. 01_format_n_mount.sh
+2. 02_install_pkgs_n_chroot.sh
+3. 03_config_base_install.sh
+4. 04_config_fresh_install.sh
+5. 05_finish_install.sh
 
 ## What a complete installation might look like
 
-### `format_n_mount.sh`
+### `01_format_n_mount.sh`
 ```
 ping www.archlinux.org
 # dhclient
@@ -29,12 +29,12 @@ git clone https://github.com/Hmz-x/arch-install
 # If something wrong with fstab entry, fix it and write to /mnt/etc/fstab
 # genfstab -U /mnt > /mnt/etc/fstab
 ```
-### `install_pkgs_n_chroot.sh`
+### `02_install_pkgs_n_chroot.sh`
 ```
 ./arch-install/install_pkgs_n_chroot.sh
 # You are now inside chroot
 ```
-### `config_base_install.sh`
+### `03_config_base_install.sh`
 ```
 pacman -Sy
 pacman -S git
@@ -45,12 +45,12 @@ exit # exit out of chroot
 umount -R /mnt # unmount all partitions
 reboot # remove installation media once machine is shut off
 ```
-### `config_fresh_install.sh`
+### `04_config_fresh_install.sh`
 ```
 # Log in as root
 ./arch-install/config_fresh_install.sh
 ```
-### `finish_install.sh`
+### `05_finish_install.sh`
 ```
 # Log back in as regular user
 sudo dhclient # Run if a network connection is not present
