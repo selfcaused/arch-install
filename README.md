@@ -6,14 +6,6 @@ as Artix & etc. as well. Run the scripts in the right order to successfuly
 install arch. Always switch system boot settings to UEFI if it's BIOS by
 default (even in a virtual environment) before running this script.
 
-## Order of the scripts
-
-1. 01_format_n_mount.sh
-2. 02_install_pkgs_n_chroot.sh
-3. 03_config_base_install.sh
-4. 04_config_fresh_install.sh
-5. 05_finish_install.sh
-
 ## What a complete installation might look like
 
 ### `01_format_n_mount.sh`
